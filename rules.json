@@ -1,0 +1,26 @@
+{
+  "estimate_type_keywords": {
+    "확정": ["확정", "정산", "준공", "완료", "final"],
+    "실행": ["실행", "원가", "실행예산", "cost"],
+    "입찰": ["입찰", "제출", "견적", "bid"]
+  },
+  "estimate_type_weights": {
+    "filename": 60,
+    "content": 30,
+    "amount_pattern": 10
+  },
+  "trade_keywords": {
+    "토공": ["터파기", "되메우기", "토사", "흙막이"],
+    "철근콘크리트": ["철근", "콘크리트", "거푸집", "타설"],
+    "배수": ["배수", "관로", "우수", "집수정"],
+    "포장": ["아스콘", "포장", "보도블록"],
+    "구조물": ["옹벽", "측구", "맨홀", "암거"]
+  },
+  "pdf_context_keywords": ["상세도", "전개도", "단면도"],
+  "pdf_penalty_keywords": ["관로", "기존관", "UA", "UB"],
+  "learning": {
+    "min_repeat": 3,
+    "max_error_rate": 0.15
+  },
+  "learned_multiplier_rules": []
+}

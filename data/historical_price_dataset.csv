@@ -1,0 +1,13 @@
+﻿project_name,vendor_name,estimate_type,기준일자,공종,세부공종,품명,규격,단위,수량,단가,금액,지역,현장유형
+,,,,structure,wall,retaining wall concrete,L=12.5 H=4.2 T=0.3 D13@300,M3,10.0,136080.0,1360800.0,SEOUL,CIVIL
+,,,,structure,rebar,rebar processing,D13@300,KG,2500.0,2041.2,5103000.0,SEOUL,CIVIL
+,,,,structure,form,formwork,plywood,M2,180.0,28350.0,5103000.0,SEOUL,CIVIL
+,,,,structure,wall,retaining wall concrete,L=12.5 H=4.2 T=0.3 D13@300,M3,10.0,118800.9,1188009.0,SEOUL,CIVIL
+,,,,structure,rebar,rebar processing,D13@300,KG,2500.0,30134.24,75335600.0,SEOUL,CIVIL
+,,,,structure,form,formwork,plywood,M2,180.0,40542.69,7297684.2,SEOUL,CIVIL
+SMOKE_TEST_PROJECT,SYSTEM_TEST,EXEC,2026-04-09,structure,wall,retaining wall concrete,L=12.5 H=4.2 T=0.3 D13@300,M3,10.0,117671.19,1176711.9,SEOUL,CIVIL
+SMOKE_TEST_PROJECT,SYSTEM_TEST,EXEC,2026-04-09,structure,rebar,rebar processing,D13@300,KG,2500.0,40808.75,102021875.0,SEOUL,CIVIL
+SMOKE_TEST_PROJECT,SYSTEM_TEST,EXEC,2026-04-09,structure,form,formwork,plywood,M2,180.0,47355.64,8524015.2,SEOUL,CIVIL
+SMOKE_TEST_PROJECT,SYSTEM_TEST,EXEC,2026-04-09,structure,wall,retaining wall concrete,L=12.5 H=4.2 T=0.3 D13@300,M3,10.0,125007.76,1250077.6,SEOUL,CIVIL
+SMOKE_TEST_PROJECT,SYSTEM_TEST,EXEC,2026-04-09,structure,rebar,rebar processing,D13@300,KG,2500.0,42675.7,106689250.0,SEOUL,CIVIL
+SMOKE_TEST_PROJECT,SYSTEM_TEST,EXEC,2026-04-09,structure,form,formwork,plywood,M2,180.0,46312.41,8336233.8,SEOUL,CIVIL

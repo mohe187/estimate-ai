@@ -1,0 +1,6 @@
+{
+  "onedrive_base_path": "C:\\Users\\mohe1\\OneDrive\\문서\\견적_AI_자동화(베타)\\data",
+  "local_data_path": "data",
+  "auto_match_threshold": 85,
+  "candidate_match_threshold": 65
+}
