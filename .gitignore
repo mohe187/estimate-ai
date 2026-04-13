@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.streamlit/
+streamlit_err.log
+streamlit_out.log
+data/outputs/
+data/*.csv
+*.log
